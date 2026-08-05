@@ -30,3 +30,6 @@ connection_info.txt
 # Internal migration reports — not for public distribution
 ABYSSDB_REBRAND_REPORT.md
 PLUGIN_MIGRATION_REPORT.md
+
+# Local test fixtures (not for distribution)
+test-scripts/
