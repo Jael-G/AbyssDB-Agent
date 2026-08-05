@@ -1,0 +1,15 @@
+{
+  "name": "abyssdb",
+  "description": "AbyssDB Agent — AI-powered database security auditing. Database reconnaissance and controlled export workflows for authorized security testing.",
+  "owner": {
+    "name": "Jael Gonzalez De Arce"
+  },
+  "plugins": [
+    {
+      "name": "abyssdb-agent",
+      "source": "./",
+      "description": "AbyssDB Agent — AI-powered database security auditing agent. Connects to authorized databases, maps structures, identifies sensitive data, and performs controlled export workflows.",
+      "version": "1.0.0"
+    }
+  ]
+}

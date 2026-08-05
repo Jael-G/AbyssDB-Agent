@@ -1,0 +1,32 @@
+{
+  "name": "abyssdb-agent",
+  "version": "1.0.0",
+  "description": "AbyssDB Agent — an AI-powered database security auditing agent. Connects to authorized database environments, maps structures, analyzes sensitive data exposure, and performs controlled export workflows.",
+  "author": {
+    "name": "Jael Gonzalez De Arce"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ai-agent",
+    "database",
+    "database-security",
+    "database-intelligence",
+    "reconnaissance",
+    "mysql",
+    "postgresql",
+    "mssql",
+    "enumeration",
+    "sensitivity-analysis",
+    "data-analysis"
+  ],
+  "agents": [
+    "./agents/abyssdb.md"
+  ],
+  "commands": [
+    "./commands/"
+  ],
+  "skills": [
+    "./skills/"
+  ],
+  "repository": "https://github.com/JAEL-G/AbyssDB-Agent"
+}

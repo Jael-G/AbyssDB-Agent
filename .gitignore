@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Credentials and extracted data
+connection_info.txt
+*.csv
+!resources/**/*.csv
+
+# Session state
+.claude/session*
+.claude/worktrees/
+
+# Claude Code machine-local settings (per-machine permissions — not for publication)
+# (covers atomic-write temp files like settings.local.json.tmp.*)
+.claude/settings*.json*
+
+# IDE
+.vscode/
+.idea/
+
+# Design source files (not distributed)
+*.psd
+
+# Internal migration reports — not for public distribution
+ABYSSDB_REBRAND_REPORT.md
+PLUGIN_MIGRATION_REPORT.md
